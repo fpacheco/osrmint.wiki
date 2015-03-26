@@ -2,3 +2,11 @@
 osrmint_getRoutePoints
 ***********************
 Descripción de comando
+
+```sql
+SELECT * 
+FROM osrmint_getRoutePoints( 
+(select * FROM osrmint_viaroute('SELECT c.id AS seq, c.id as nodeid, ST_X(c.geom) as x, ST_Y(c.geom) AS y FROM contenedores_geom c ORDER BY c.id LIMIT 10;', 
+'http://localhost:5000/viaroute')) 
+);
+```
