@@ -1,1 +1,1 @@
-Descripcion de comando
+Descripción de comando
