@@ -1,0 +1,4 @@
+***********************
+osrmint_getRoutePoints
+***********************
+Descripción de comando
